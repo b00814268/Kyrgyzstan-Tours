@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyrgyzstan Tours</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-dark border-bottom border-body" data-bs-theme="dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.svg" alt="Logo" width="30" height="24">
+                Kyrgyzstan Tours
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <span class="bi bi-instagram"></span> Instagram
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <header class="container-fluid bg-dark p-4 mb-5">
+
+        <h1 class="display-1 fw-bold text-white text-md-start text-center">Discover Kyrgyzstan</h1>
+        <p class="lead text-white">Experience the raw beauty of Central Asia. From the turquoise waters of Issyk-Kul to the epic peaks of the Tian Shan mountains and the rich nomadic culture of the Kyrgyz people,
+            <strong class="text-secondary">your adventure of a lifetime starts here.</strong>
+        </p>
+
+        <button data-bs-target="#infoModal" data-bs-toggle="modal" class="btn btn-outline-light">
+            More Info
+        </button>
+
+    </header>
+
+
+    <div class="modal fade" id="infoModal" tabindex="-1">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h1 class="modal-title">About Kyrgyzstan Tours</h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>Welcome to <strong>Kyrgyzstan Tours</strong>, your local expert guide to one of Central Asia's most breathtaking countries.</p>
+                    <p>We offer trekking expeditions, yurt stays, horseback riding across alpine meadows, and cultural immersion experiences with nomadic families.</p>
+                    <p>Whether you are an adventurer, a nature lover, or a curious traveler, Kyrgyzstan has something extraordinary waiting for you.</p>
+                </div>
+
+                <div class="modal-footer">
+                    <a href="contact.html">
+                        <span class="bi bi-envelope"></span> Book a Tour
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <section class="container mb-5">
+
+        <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="https://plus.unsplash.com/premium_photo-1669377175101-c4b272e611a6?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8" class="d-block w-100" alt="Issyk-Kul Lake">
+                    <div class="carousel-caption">
+                        <h3>Issyk-Kul Lake</h3>
+                        <p>The second largest alpine lake in the world, warm and crystal clear all year round.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://plus.unsplash.com/premium_photo-1697730150003-26a1d469adb4?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="Tian Shan Mountains">
+                    <div class="carousel-caption">
+                        <h3>Tian Shan Mountains</h3>
+                        <p>Trek through some of the most dramatic mountain scenery in all of Central Asia.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1489421382202-f7ec0cfd96f7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8a3lyZ3l6c3RhbnxlbnwwfHwwfHx8MA%3D%3D" class="d-block w-100" alt="Nomadic Culture">
+                    <div class="carousel-caption">
+                        <h3>Nomadic Culture</h3>
+                        <p>Sleep in a traditional yurt and experience the authentic life of the Kyrgyz nomads.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <main class="container-md">
+
+        <div class="row">
+
+            <section class="col-md-4 mb-md-3 mb-5">
+                <div class="card">
+                    <img src="https://plus.unsplash.com/premium_photo-1669377175101-c4b272e611a6?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8" alt="Issyk-Kul Lake">
+                    <div class="card-body">
+                        <h5 class="card-title">Issyk-Kul Lake</h5>
+                        <p class="card-text">Relax on the shores of this stunning alpine lake, surrounded by snow-capped peaks and crystal-clear turquoise water.</p>
+                        <a class="btn btn-dark" href="contact.html">Book Now</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="col-md-4 mb-md-3 mb-5">
+                <div class="card">
+                    <img src="https://plus.unsplash.com/premium_photo-1697730150003-26a1d469adb4?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tian Shan Mountains">
+                    <div class="card-body">
+                        <h5 class="card-title">Tian Shan Trekking</h5>
+                        <p class="card-text">Conquer high-altitude passes and camp under a sky full of stars deep in the heart of the Tian Shan range.</p>
+                        <a href="contact.html" class="btn btn-dark">Book Now</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="col-md-4 mb-md-3 mb-5">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1489421382202-f7ec0cfd96f7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8a3lyZ3l6c3RhbnxlbnwwfHwwfHx8MA%3D%3D" alt="Nomadic Yurt Stay">
+                    <div class="card-body">
+                        <h5 class="card-title">Nomadic Yurt Stay</h5>
+                        <p class="card-text">Live like a true Kyrgyz nomad. Ride horses across open meadows, share meals with local families and sleep in a cozy yurt.</p>
+                        <a href="contact.html" class="btn btn-dark">Book Now</a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <div class="bg-secondary p-3">
+            <p class="text-white">At Kyrgyzstan Tours, every trip is designed to give you a genuine connection with this extraordinary land. Our experienced local guides have been leading expeditions across Kyrgyzstan for over a decade. From the sweeping Fergana Valley to the remote Son-Kul plateau, we take you to places most travelers never see. Let us show you the real Kyrgyzstan.</p>
+        </div>
+
+    </main>
+
+
+    <footer class="container-fluid bg-dark p-4 mt-5">
+        <p class="text-white text-center">Kyrgyzstan Tours &copy; 2026 — Experience Central Asia like never before.</p>
+        <p class="text-center">
+            <a class="text-secondary" href="contact.html">Contact Us</a>
+        </p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
